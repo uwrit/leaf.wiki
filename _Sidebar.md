@@ -1,0 +1,1 @@
+<a><img src="https://github.com/uwrit/leaf/blob/master/src/ui-client/public/images/logos/apps/leaf.svg" width="120px" align="left" hspace="10" vspace="6"></a>
