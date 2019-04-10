@@ -21,7 +21,7 @@ Make a query:
 And find her answer:
 <p align="center"><img src="https://user-images.githubusercontent.com/10424962/55850939-73f95a00-5b0b-11e9-8ef1-516bc4d3d0de.png"/></p>
 
-### Real world results
+### Results
 While Leaf can't solve every clinical data problem, it has enabled and helped hundreds of research and quality improvement projects at our institution, all while reducing the overall maintenance and support burden for our informatics teams. Here are a few projects that used Leaf:
 * <a href="https://doi.org/10.1093/ofid/ofy184" target="_blank">Risk Factors for Indeterminate Outcome on Interferon Gamma Release Assay in Non-US-Born Persons Screened for Latent Tuberculosis Infection</a>
 
