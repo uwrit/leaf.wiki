@@ -12,7 +12,7 @@ Clinical databases are often the starting point for nearly any kind of clinical 
 
 As an example, imagine a young researcher interested in <a href="https://www.ncbi.nlm.nih.gov/pubmed/28880458" target="_blank">studying low platelet counts in children diagnosed with congenital anomalies</a>. She's interested in learning about patients at her institution, but may not have the funding to pay to extract the data, or the time to wait in line to request it.
 
-With just Leaf and her laptop, it's easy for her to create a find the criteria:
+With just Leaf and her laptop, it's easy for her to find the criteria:
 <p align="center"><img src="https://user-images.githubusercontent.com/10424962/55850440-2e3b9200-5b09-11e9-81b9-b4191df5ec61.png"/></p>
 
 Make a query:
