@@ -19,7 +19,7 @@ Make a query:
 <p align="center"><img src="https://user-images.githubusercontent.com/10424962/55850331-c38a5680-5b08-11e9-851e-9709f27385e1.png"/></p>
 
 And find her answer:
-<p align="center"><img src="https://user-images.githubusercontent.com/10424962/55850360-dd2b9e00-5b08-11e9-8ad1-00554ede7421.png"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/10424962/55850939-73f95a00-5b0b-11e9-8ef1-516bc4d3d0de.png"/></p>
 
 ## Where Leaf is used
 A production Leaf instance is hosted at <a href="https://www.uwmedicine.org/" target="_blank">UW Medicine</a> at the <a href="https://www.washington.edu/" target="_blank">University of Washington</a> in Seattle, USA. The <a href="https://www.iths.org/" target="_blank">Institute of Translational Health Sciences</a>, also at the University of Washington and a key partner of our team, has a page about Leaf here https://www.iths.org/investigators/services/bmi/leaf if you are interested.
