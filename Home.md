@@ -21,6 +21,9 @@ Make a query:
 And find her answer:
 <p align="center"><img src="https://user-images.githubusercontent.com/10424962/55850939-73f95a00-5b0b-11e9-8ef1-516bc4d3d0de.png"/></p>
 
+While Leaf can't solve every clinical data problem, it has enabled and helped hundreds of research and quality improvement projects at our institution, all while reducing the overall maintenance and support burden for our informatics teams. Here are a few projects that used Leaf:
+* <a href="https://doi.org/10.1093/ofid/ofy184" target="_blank">Risk Factors for Indeterminate Outcome on Interferon Gamma Release Assay in Non-US-Born Persons Screened for Latent Tuberculosis Infection</a>
+
 ## Where Leaf is used
 A production Leaf instance is hosted at <a href="https://www.uwmedicine.org/" target="_blank">UW Medicine</a> at the <a href="https://www.washington.edu/" target="_blank">University of Washington</a> in Seattle, USA. The <a href="https://www.iths.org/" target="_blank">Institute of Translational Health Sciences</a>, also at the University of Washington and a key partner of our team, has a page about Leaf here https://www.iths.org/investigators/services/bmi/leaf if you are interested.
 
