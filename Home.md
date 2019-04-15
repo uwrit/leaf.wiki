@@ -24,7 +24,7 @@ And find her answer:
 ### Results
 While Leaf can't solve every clinical data problem, it has enabled and helped hundreds of research and quality improvement projects at our institution, all while reducing the overall maintenance and support burden for our informatics teams. Here are a few projects that used Leaf:
 * <a href="https://doi.org/10.1093/ofid/ofy184" target="_blank">Risk Factors for Indeterminate Outcome on Interferon Gamma Release Assay in Non-US-Born Persons Screened for Latent Tuberculosis Infection</a>
-<a>Demographic, clinical and immunologic correlates among a cohort of 50 cocaine users demonstrating anti-neutrophil cytoplasmic antibodies (currently in review)</a>
+* <a>Demographic, clinical and immunologic correlates among a cohort of 50 cocaine users demonstrating anti-neutrophil cytoplasmic antibodies (currently in review)</a>
 * <a href="https://acrabstracts.org/abstract/the-interferon-gamma-release-assay-is-a-novel-predictor-of-disease-activity-in-systemic-lupus-erythematosus/">The Interferon Gamma Release Assay Is a Novel Predictor of Disease Activity in Systemic Lupus Erythematosus</a>
 
 ## Where Leaf is used
