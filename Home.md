@@ -24,6 +24,13 @@ And find her answer:
 ### Results
 While Leaf can't solve every clinical data problem, it has enabled and helped hundreds of research and quality improvement projects at our institution, all while reducing the overall maintenance and support burden for our informatics teams. Here are a few projects that used Leaf:
 * <a href="https://doi.org/10.1093/ofid/ofy184" target="_blank">Risk Factors for Indeterminate Outcome on Interferon Gamma Release Assay in Non-US-Born Persons Screened for Latent Tuberculosis Infection</a>
+* <a href="https://www.jvascsurg.org/article/S0741-5214(18)30694-3/fulltext">PC040. Disease-Based Observational Cohort Study of Patients With Thoracoabdominal Aortic Aneurysm</a>
+* <a href="https://www.ncbi.nlm.nih.gov/pubmed/30552040">Left ventricular hypertrophy is a possible biomarker for early mortality after type B aortic dissection</a>
+* <a href="https://www.journalacs.org/article/S1072-7515(17)31397-2/abstract">Safety of Expectant Management for Adhesive Small Bowel Obstruction: A Systematic Review</a>
+* <a href="https://www.jvascsurg.org/article/S0741-5214(18)30519-6/abstract">IP003. Aortic Dissection-Related Mortality in Washington State Remains Unchanged From 1996 to 2016</a>
+* <a href="https://www.jvascsurg.org/article/S0741-5214(18)31457-5/fulltext">Trends in Washington State Aortic-Related Deaths Over a 21-Year Period, 1996-2016</a>
+* <a href="https://www.jvascsurg.org/article/S0741-5214(19)30184-3/abstract">Washington State abdominal aortic aneurysm-related mortality shows a steady decline between 1996 and 2016</a>
+* <a href="https://www.jvascsurg.org/article/S0741-5214(18)31457-5/fulltext">Disease-Based Observation Cohort Study of Patients with Thoracoabdominal Aortic Aneurysm</a>
 * <a>Demographic, clinical and immunologic correlates among a cohort of 50 cocaine users demonstrating anti-neutrophil cytoplasmic antibodies (currently in review)</a>
 * <a href="https://acrabstracts.org/abstract/the-interferon-gamma-release-assay-is-a-novel-predictor-of-disease-activity-in-systemic-lupus-erythematosus/">The Interferon Gamma Release Assay Is a Novel Predictor of Disease Activity in Systemic Lupus Erythematosus</a>
 
